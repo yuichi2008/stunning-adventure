@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // 1 dan 10 gacha bo'lgan sonlarni konsolga chiqaring.
+        for (let i = 1; i <= 10; i++) {
+            console.log(i);
+        }
+        // 1 dan 100 gacha bo‘lgan juft sonlarni chiqaring.
+        for (let i = 2; i <= 100; i += 2) {
+            console.log(i);
+        }
+        // 1 dan 50 gacha bo‘lgan toq sonlarning yig‘indisini toping.
+        let sumOdd = 0;
+        for (let i = 1; i <= 50; i += 2) {
+            sumOdd += i;
+        }
+        console.log("Natija:", sumOdd);
+        // Foydalanuvchi kiritgan sonning faktorialini hisoblang.
+        function factorial(n) {
+            let userInput = prompt("Iltimos, biror son kiriting:");
+            let result = 1;
+            for (let i = 5; i <= n; i++) {
+                result *= i;
+            }
+            return result;
+        }
+        // WHILE tasks
+        let i = 1;
+        while (i <= 10) {
+            console.log(i);
+            i++;
+        }
+        // 1 dan 20 gacha bo‘lgan sonlarni while sikli orqali chiqaring.
+        i = 1;
+        while (i <= 20) {
+            console.log(i);
+            i++;
+        }
+        // 10 dan 1 gacha bo‘lgan sonlarni kamayish tartibida chiqaring.
+        i = 10;
+        while (i >= 1) {
+            console.log(i);
+            i--;
+        }
+        // DO...WHILE tasks
+        i = 1;
+        do {
+            console.log(i);
+            i++;
+        } while (i <= 10);
+        // 1 dan foydalanuvchi kiritgan songacha bo‘lgan sonlarning ko‘paytmasini toping.
+        let userInput = prompt("Iltimos, biror son kiriting:");
+        let product = 1;
+        for (let j = 1; j <= userInput; j++) {
+            product *= j;
+        }
+        console.log("Natija:", product);
+        // Foydalanuvchidan raqam so‘rab, 0 kiritilgunga qadar ularni console ga chiqaring.
+        let number;
+        do {
+            number = prompt("Iltimos, biror raqam kiriting (0 ni kiritsangiz, to'xtaydi):");
+            console.log("Siz kiritgan raqam:", number);
+        } while (number != 0);
+        // FOR...OF tasks
+        let numbers = [1, 2, 3, 4, 5];
+        for (let num of numbers) {
+            console.log("Raqam:", num);
+        }
+        // Massivdagi barcha elementlarni for...of orqali chiqaring.
+        let fruits = ["olma", "banan", "apelsin"];
+        for (let fruit of fruits) {
+            console.log("Meva:", fruit);
+        }
+        // Massivdagi barcha sonlarning yig‘indisini for...of orqali hisoblang.
+        let nums = [10, 20, 30, 40, 50];
+        let sum = 0;
+        for (let n of nums) {
+            sum += n;
+        }
+        console.log("Yig‘indi:", sum);
+    </script>
+</body>
+</html>
